@@ -1,5 +1,14 @@
-# Welcome my github!
+<p align="center">
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/compact.svg">
+  <img src="assets/profile.svg" width="100%" alt="渐冬橙 · isJDongYa，广州的软件开发者">
+</picture>
+</p>
 
-[![JDong's github stats](https://github-readme-stats.vercel.app/api?username=isJDongYa&show_icons=true&icon_color=98FB98&bg_color=424242&title_color=98FB98&text_color=ddd)](https://github.com/isJDongYa/github-readme-stats)
+<p align="center">最近在做<strong>墨伴</strong>，一款 AI 协作工具。</p>
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=isJDongYa&layout=compact&card_width=445&bg_color=424242&title_color=98FB98&text_color=ddd)](https://github.com/isJDongYa/github-readme-stats)
+<p align="center">
+  <a href="https://github.com/isJDongYa/mokrew"><img src="assets/repository.svg" alt="Mokrew 仓库" height="34"></a>&nbsp;
+  <a href="https://mokrew.com/"><img src="assets/website.svg" alt="mokrew.com" height="34"></a>&nbsp;
+  <a href="readme.en.md" lang="en" title="English"><img src="assets/language.svg" alt="English" height="34"></a>
+</p>
