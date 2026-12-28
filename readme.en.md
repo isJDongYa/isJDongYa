@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(max-width: 640px)" srcset="assets/compact.svg">
-  <img src="assets/profile.svg" width="100%" alt="isJDongYa · 渐冬橙, software developer in Guangzhou">
+  <img src="assets/profile.svg" width="100%" alt="isJDongYa · 渐冬橙, software developer in Guangzhou. A little orange in headphones works at a laptop as 20 city scenes pass by.">
 </picture>
 </p>
 

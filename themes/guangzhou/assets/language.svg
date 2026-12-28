@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="34" height="34" viewBox="0 0 34 34" role="img"><title>English / 中文</title>
 <style>
- svg{--fill:#1d284f;--paper:#f0f3ff;--line:#d2dcf9;--ink:#263464;--soft:#f6f8fa;--border:#d6dce3;--second:#536273;--accent:#ffc09b}
- @media(prefers-color-scheme:dark){svg{--fill:#222d59;--paper:#192342;--line:#3e5085;--ink:#f0f2fc;--soft:#1b222c;--border:#3a4553;--second:#dce1e6}}
+ svg{--fill:#222552;--paper:#ffb88721;--line:#2225524f;--ink:#222552;--soft:#f6f8fa;--border:#d6dce3;--second:#536273;--accent:#ffb887}
+ @media(prefers-color-scheme:dark){svg{--fill:#222552;--paper:#111637;--line:#ffb88772;--ink:#fff4e4;--soft:#1b222c;--border:#3a4553;--second:#dce1e6}}
 </style><rect x=".5" y=".5" width="33" height="33" rx="10" fill="var(--soft)" stroke="var(--border)"/><path d="M8.5 12h11m-5.5-3v3m3.3.3c-.8 4.5-3.6 8.2-8.5 10.5m1.8-8.1c.8 1.8 2.6 4.1 5.2 5.3m1.4 5 4-10.1L25.5 25m-6.7-3.4h5.3" fill="none" stroke="var(--second)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55"/>
 </svg>

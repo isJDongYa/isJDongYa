@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(max-width: 640px)" srcset="assets/compact.svg">
-  <img src="assets/profile.svg" width="100%" alt="渐冬橙 · isJDongYa，广州的软件开发者">
+  <img src="assets/profile.svg" width="100%" alt="渐冬橙 · isJDongYa，广州的软件开发者。戴着耳机的小橙子坐在电脑前，窗外轮播 20 座城市的风景。">
 </picture>
 </p>
 
